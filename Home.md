@@ -1,9 +1,9 @@
-###Welcome to the The-Event-Engine wiki!###
+Welcome to the The-Event-Engine wiki!
 
-#In the following pages you can find several How-To's and documentation on The Event Engine's startup/shutdown process.#
-#Specific events will be documented below until enough are created that warrent a seperate page.#
+###In the following pages you can find several How-To's and documentation on The Event Engine's startup/shutdown process.###
+###Specific events will be documented below until enough are created that warrent a seperate page.###
 
-#Engine Thrown/Used Events#
+###Engine Thrown/Used Events###
 | Event ID           | Used By           | Expected Arguments | Description |
 | ------------------ | ----------------- | ------------------ | ----------- |
 | EVENT_INITIAL_HOOK | int main          | none | Thrown by engine as initial hook for early-init packs |
